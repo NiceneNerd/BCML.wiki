@@ -1,0 +1,3 @@
+Welcome to the BCML wiki! BCML is a powerful mod management tool for *The Legend of Zelda: Breath of the Wild*. It can be used to install, prioritize, merge, convert, and create mods, primarily for use with Cemu. It also supports Wii U export, and the plan in the (distant) future is to support merging and exporting mods for Switch. The purpose of this wiki is to help explain how it works, how to use it effectively, and how to solve problems you may encounter.
+
+For installation instructions, see the [readme](https://github.com/NiceneNerd/BCML/blob/master/docs/README.md#setup).
