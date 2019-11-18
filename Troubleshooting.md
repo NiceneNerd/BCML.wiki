@@ -29,10 +29,10 @@ For more information on how BCML locates game content, see the source code for `
 
 ## Mod Installation Problems
 
-### `FileNotFoundError`: No rules.txt was found in MOD_NAME.
+### FileNotFoundError: No rules.txt was found in MOD_NAME.
 This one is as it says. BCML didn't find a `rules.txt` file in the mod you picked. BCML only supports either graphic pack mods or BNPs. Other formats will need to be converted first.
 
-### `ValueError:` Invalid version: 1-wiiu (expected 1-3).
+### ValueError: Invalid version: 1-wiiu (expected 1-3).
 The mod you are trying to install contains a [BYML](https://zeldamods.org/wiki/BYML) file (often `ActorInfo.product.sbyml`) that has been corrupted by an outdated BYML tool.
 
 ### There was an error installing MODNAME. It processed successfully, but could not be added to your BCML mods.
@@ -41,7 +41,7 @@ If the full text of the error includes anything about XML, you probably either (
 ### BCML hangs forever at "Enabling installed mods in Cemu".
 The cause of this bug is unknown, and reinstalling Cemu is the only known fix.
 
-### `FileNotFoundError`: [WinError 2] The system cannot find the file specified.
+### FileNotFoundError: [WinError 2] The system cannot find the file specified.
 Check if the rest of the error text says anything about `subprocess` or `wszst_yaz0`. If so, your problem is probably that you are running 32 bit Python, but BCML requires 64 bit Python.
 
 ## In-game Problems
