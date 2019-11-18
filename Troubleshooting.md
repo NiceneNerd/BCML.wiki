@@ -10,7 +10,7 @@ This usually means that Python has not been correctly added to your PATH. You ca
 
 https://lmgtfy.com/?q=add+python+to+path
 
-### "The Cemu settings file could not be found."
+### The Cemu settings file could not be found.
 You have set your Cemu directory in the BCML settings incorrectly. The exact folder you put into BCML must be the one that contains `Cemu.exe` and `settings.xml`.
 
 ### "The Cemu update directory could not be found" or "The Cemu aoc directory could not be found."
@@ -29,19 +29,19 @@ For more information on how BCML locates game content, see the source code for `
 
 ## Mod Installation Problems
 
-### "`FileNotFoundError`: No rules.txt was found in MOD_NAME."
+### `FileNotFoundError`: No rules.txt was found in MOD_NAME.
 This one is as it says. BCML didn't find a `rules.txt` file in the mod you picked. BCML only supports either graphic pack mods or BNPs. Other formats will need to be converted first.
 
-### "`ValueError:` Invalid version: 1-wiiu (expected 1-3)."
+### `ValueError:` Invalid version: 1-wiiu (expected 1-3).
 The mod you are trying to install contains a [BYML](https://zeldamods.org/wiki/BYML) file (often `ActorInfo.product.sbyml`) that has been corrupted by an outdated BYML tool.
 
-### "There was an error installing MODNAME. It processed successfully, but could not be added to your BCML mods."
+### There was an error installing MODNAME. It processed successfully, but could not be added to your BCML mods.
 If the full text of the error includes anything about XML, you probably either (1) have an old version of Cemu or (2) have a corrupt Cemu settings file. Make sure you have at least Cemu 1.15, and if you still have issues, try deleting `settings.xml` from the Cemu folder.
 
 ### BCML hangs forever at "Enabling installed mods in Cemu".
 The cause of this bug is unknown, and reinstalling Cemu is the only known fix.
 
-### "`FileNotFoundError`: [WinError 2] The system cannot find the file specified."
+### `FileNotFoundError`: [WinError 2] The system cannot find the file specified.
 Check if the rest of the error text says anything about `subprocess` or `wszst_yaz0`. If so, your problem is probably that you are running 32 bit Python, but BCML requires 64 bit Python.
 
 ## In-game Problems
